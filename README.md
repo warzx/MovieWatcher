@@ -36,14 +36,7 @@ A small iOS app for browsing movies from [TMDb](https://www.themoviedb.org), bui
 
 ## Tests
 
-Presenter and repository tests use Swift Testing and stubbed dependencies. Run them from Xcode with <kbd>⌘U</kbd>, or:
-
-```sh
-xcodebuild test \
-  -project MovieWatcher.xcodeproj \
-  -scheme MovieWatcher \
-  -destination 'platform=iOS Simulator,name=iPhone 16 Pro,OS=18.3.1'
-```
+Presenter and repository tests use Swift Testing and stubbed dependencies.
 
 ## Architecture
 
@@ -74,12 +67,4 @@ MovieWatcher/
 
 Technical choices: SwiftUI, Observation, async/await, URLSession, Swift Testing and SwiftLint's default rules. No third-party dependencies.
 
-## Lint
-
-```sh
-swiftlint lint
-```
-
 The only configuration is excluding the local `build` directory.
-
-This product uses the TMDb API but is not endorsed or certified by TMDb.
